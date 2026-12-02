@@ -1,48 +1,23 @@
 # Sistema de Gerenciamento de Veículos
 
-Projeto desenvolvido em linguagem C para cadastrar e gerenciar veículos de uma concessionária. O sistema oferece um menu de opções para incluir, consultar, atualizar, excluir e listar os veículos cadastrados.
-
-Os registros são armazenados em um arquivo binário chamado `veiculos.dat`. Assim, os dados permanecem salvos quando o programa é encerrado e podem ser consultados na próxima execução.
+Sistema para organizar os veículos de uma concessionária. Ele permite cadastrar e consultar informações, atualizar dados, excluir veículos e visualizar a lista completa de registros.
 
 ## Funcionalidades
 
-- **Cadastrar veículo:** adiciona um veículo usando um código de identificação.
-- **Consultar veículo:** procura um veículo pelo código.
-- **Atualizar veículo:** altera os dados de um veículo cadastrado.
-- **Excluir veículo:** remove um veículo pelo código.
-- **Listar veículos:** exibe todos os veículos cadastrados.
-- **Sair:** encerra o programa.
+- Cadastrar veículos
+- Consultar um veículo pelo código
+- Atualizar informações de um veículo
+- Excluir um veículo
+- Listar todos os veículos cadastrados
 
-O sistema também impede o cadastro de dois veículos com o mesmo código.
+## Informações dos veículos
 
-## Informações cadastradas
+Cada registro pode incluir código, marca, modelo, placa, ano, cor, quilometragem, preço, situação e dados do proprietário.
 
-Para cada veículo, o programa registra:
+## Armazenamento
 
-- Código
-- Marca e modelo
-- Placa
-- Ano
-- Cor
-- Quilometragem
-- Preço
-- Situação, como disponível ou vendido
-- Nome e telefone do proprietário
+Os cadastros são armazenados em arquivo para permanecerem disponíveis entre as execuções do sistema.
 
-## Conteúdos de programação utilizados
+## Finalidade
 
-O projeto utiliza conceitos estudados na disciplina de Algoritmos e Estrutura de Dados I:
-
-- Linguagem C
-- Variáveis compostas homogêneas e heterogêneas
-- Estruturas (`struct`), incluindo estruturas aninhadas
-- Funções com e sem parâmetros
-- Manipulação de arquivos
-- Operações de inclusão, consulta, atualização, exclusão e listagem
-
-## Como compilar e executar
-
-É necessário ter um compilador C, como o GCC, instalado no computador. Abra um terminal na pasta do projeto e compile o arquivo:
-
-```bash
-gcc main.c -o concessionaria
+Projeto acadêmico desenvolvido para aplicar os conteúdos estudados na disciplina de Algoritmos e Estrutura de Dados I.
