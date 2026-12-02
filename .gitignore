@@ -51,5 +51,9 @@ Module.symvers
 Mkfile.old
 dkms.conf
 
-# debug information files
+# Debug information files
 *.dwo
+
+# Arquivos de dados criados pelo sistema
+veiculos.dat
+temporario.dat
